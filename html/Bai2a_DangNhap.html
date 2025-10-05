@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bai2a_DangNhap</title>
+  <script>
+    function inputStudent() {
+      let HoTen = prompt("UserName");
+      let MatKhau = prompt("PassWord");
+
+      if (HoTen !== null && MatKhau !== null && HoTen !== "" && MatKhau !== "") {
+        document.getElementById("usernameCell").innerHTML = HoTen;
+        document.getElementById("passwordCell").innerHTML = MatKhau;
+      } else {
+        alert("Vui lòng không để trống!");
+      }
+    }
+  </script>
+  <style>
+    table {
+      border: 1px solid black;
+      border-collapse: collapse;
+      background-color: #f9f3f9;
+      width: 300px;
+    }
+    th {
+      color: rgb(240, 149, 196);
+      font-size: 20px;
+      text-align: center;
+      background-color: #ddd;
+      padding: 5px;
+    }
+    td {
+      border: 1px solid black;
+      padding: 5px;
+    }
+  </style>
+</head>
+<body>
+  <table id="studentList">
+    <tr>
+      <th colspan="2">THÔNG TIN ĐĂNG NHẬP</th>
+    </tr>
+    <tr>
+      <td>UserName</td>
+      <td id="usernameCell"></td>
+    </tr>
+    <tr>
+      <td>PassWord</td>
+      <td id="passwordCell"></td>
+    </tr>
+  </table>
+
+  <br>
+  <button onclick="inputStudent()">Nhập thông tin</button>
+</body>
+</html>
+
